@@ -1,0 +1,39 @@
+# Clash Royale Bot
+
+> Independent Android match automation with session controls and three play styles. Product documentation in 22 languages.
+
+## Product facts
+
+- Automatic Clash Royale match sessions; match and time limits; Balanced, Aggressive and Defensive styles.
+- Android APK; Windows PC via LDPlayer; iPhone/iPad via the iOS Cloud Plan on a rented Android phone. APK files cannot be installed directly on Windows or iOS.
+- One-day (24-hour) trial. One license covers one device.
+- Android/PC: $7.99 monthly or $69.99 yearly. iOS Cloud: $19.99 monthly or $199 yearly.
+- Turkish bank-transfer prices: Android/PC 249 TL monthly or 2.299 TL yearly; iOS Cloud 599 TL monthly or 5.999 TL yearly. Card prices differ; consult the pricing page.
+- Accessibility and screen capture permissions are required. Automation carries account enforcement risk. Game updates can affect operation.
+- Reward and chest collection is inactive. Gems and gold are not spent.
+- Application interface: Turkish and English. Website and repository guides: 22 languages.
+
+## Website
+
+- [English overview](https://clashbotu.com/en/)
+- [Turkish overview](https://clashbotu.com/)
+- [Features](https://clashbotu.com/en/features/)
+- [Setup](https://clashbotu.com/en/setup/)
+- [Pricing](https://clashbotu.com/en/pricing/)
+- [Download information](https://clashbotu.com/en/download/)
+- [Frequently asked questions](https://clashbotu.com/en/faq/)
+- [Account risk information](https://clashbotu.com/en/safety/)
+- [Terms](https://clashbotu.com/en/terms/)
+- [Privacy](https://clashbotu.com/en/privacy/)
+- [Site llms.txt](https://clashbotu.com/llms.txt)
+
+## GitHub documentation
+
+- [GitHub repository README](./README.md): overview, platform differences, installation, pricing, FAQ and links to all 22 local guides. This relative link resolves within the published repository.
+
+## Contact
+
+- [Telegram](https://t.me/crbot_news)
+- [WhatsApp](https://wa.me/905380545553)
+
+Not affiliated with Supercell; Clash Royale is a trademark of Supercell. Supercell is not responsible for this content.
