@@ -51,6 +51,6 @@
 
 [Установка Clash Royale Bot: APK для Android](https://clashbotu.com/ru/blog/clash-royale-bot-android-setup/)
 
-[Контакты и поддержка](https://clashbotu.com/ru/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[Контакты и поддержка](https://clashbotu.com/ru/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 Не связан с Supercell; Clash Royale — товарный знак Supercell. Supercell не несёт ответственности за этот контент.

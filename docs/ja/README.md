@@ -49,6 +49,6 @@ Clash Royale Botを設定するには、Android用APKをインストールし、
 
 [Clash Royale BotのAndroid設定](https://clashbotu.com/ja/blog/clash-royale-bot-android-setup/)
 
-[お問い合わせ・サポート](https://clashbotu.com/ja/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[お問い合わせ・サポート](https://clashbotu.com/ja/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 Supercellとは関係ありません。Clash RoyaleはSupercellの商標です。 Supercellはこのコンテンツについて責任を負いません。

@@ -51,6 +51,6 @@ Clash Royale Bot kurulumu; Android APK'yı yükleme, lisans veya denemeyi etkinl
 
 [Clash Royale Bot Android APK Kurulum Rehberi](https://clashbotu.com/blog/clash-royale-bot-android-kurulum/)
 
-[İletişim ve destek](https://clashbotu.com/iletisim/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[İletişim ve destek](https://clashbotu.com/iletisim/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 Supercell ile bağlantılı değildir; Clash Royale, Supercell'in ticari markasıdır. Supercell bu içerikten sorumlu değildir.

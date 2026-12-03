@@ -51,6 +51,6 @@ Untuk menyiapkan Clash Royale Bot, pasang APK Android, aktifkan lisensi atau uji
 
 [Cara Instal APK Clash Royale Bot di Android](https://clashbotu.com/id/blog/cara-instal-clash-royale-bot-android/)
 
-[Kontak dan dukungan](https://clashbotu.com/id/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[Kontak dan dukungan](https://clashbotu.com/id/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 Tidak berafiliasi dengan Supercell; Clash Royale adalah merek dagang milik Supercell. Supercell tidak bertanggung jawab atas konten ini.

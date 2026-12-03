@@ -94,6 +94,6 @@ Yes. Automation carries a risk of account enforcement. Review the game provider�
 
 Use the [download page](https://clashbotu.com/en/download/) and review the [terms](https://clashbotu.com/en/terms/) and [privacy policy](https://clashbotu.com/en/privacy/) before granting permissions. Test the setup during the one-day trial.
 
-**[Contact and support](https://clashbotu.com/en/contact/)** · **[Telegram](https://t.me/crbot_news)** · **[WhatsApp](https://wa.me/905380545553)**
+**[Contact and support](https://clashbotu.com/en/contact/)** · **[Telegram](https://t.me/crbot_news)** · **[WhatsApp](https://wa.me/905309483277)**
 
 Not affiliated with Supercell; Clash Royale is a trademark of Supercell. Supercell is not responsible for this content.

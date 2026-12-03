@@ -51,6 +51,6 @@ For å sette opp Clash Royale Bot installerer du Android-APK-en, aktiverer en li
 
 [Clash Royale Bot: installer APK på Android](https://clashbotu.com/no/blogg/clash-royale-bot-android-oppsett/)
 
-[Kontakt og brukerstøtte](https://clashbotu.com/no/kontakt/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[Kontakt og brukerstøtte](https://clashbotu.com/no/kontakt/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 Ikke tilknyttet Supercell; Clash Royale er et varemerke som tilhører Supercell. Supercell er ikke ansvarlig for dette innholdet.

@@ -51,6 +51,6 @@ Clash Royale Botin käyttöönotossa asennetaan Android-APK, aktivoidaan lisenss
 
 [Clash Royale Botin Android-APK:n asennusopas](https://clashbotu.com/fi/blogi/clash-royale-bot-android-asennus/)
 
-[Yhteystiedot ja tuki](https://clashbotu.com/fi/yhteystiedot/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[Yhteystiedot ja tuki](https://clashbotu.com/fi/yhteystiedot/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 Ei sidoksia Supercell-yhtiöön; Clash Royale on Supercell-yhtiön tavaramerkki. Supercell ei vastaa tästä sisällöstä.

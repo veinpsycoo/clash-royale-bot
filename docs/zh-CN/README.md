@@ -51,6 +51,6 @@
 
 [Android 对战机器人安装指南](https://clashbotu.com/zh-CN/blog/clash-royale-bot-android-setup/)
 
-[联系与支持](https://clashbotu.com/zh-CN/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[联系与支持](https://clashbotu.com/zh-CN/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 与 Supercell 无关联；Clash Royale 是 Supercell 的商标。 Supercell不对此内容负责。

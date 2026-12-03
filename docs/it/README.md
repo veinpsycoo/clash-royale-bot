@@ -51,6 +51,6 @@ Per configurare Clash Royale Bot, installa l'APK Android, attiva una licenza o u
 
 [Clash Royale Bot: installare l'APK su Android](https://clashbotu.com/it/blog/clash-royale-bot-installazione-android/)
 
-[Contatti e assistenza](https://clashbotu.com/it/contatti/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[Contatti e assistenza](https://clashbotu.com/it/contatti/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 Non affiliato a Supercell; Clash Royale è un marchio di Supercell. Supercell non è responsabile di questi contenuti.

@@ -53,7 +53,7 @@
 
 [دليل تثبيت Clash Royale Bot على Android](https://clashbotu.com/ar/blog/clash-royale-bot-android-setup/)
 
-[التواصل والدعم](https://clashbotu.com/ar/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[التواصل والدعم](https://clashbotu.com/ar/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 لا يرتبط بـ Supercell؛ وClash Royale علامة تجارية مملوكة لـ Supercell. Supercell غير مسؤولة عن هذا المحتوى.
 

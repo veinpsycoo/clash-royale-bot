@@ -51,6 +51,6 @@ Cần quyền trợ năng và ghi màn hình. Bot không nhận phần thưởng
 
 [Cài đặt APK Clash Royale Bot trên Android](https://clashbotu.com/vi/blog/cai-dat-clash-royale-bot-tren-android/)
 
-[Liên hệ và hỗ trợ](https://clashbotu.com/vi/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[Liên hệ và hỗ trợ](https://clashbotu.com/vi/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 Không liên kết với Supercell; Clash Royale là nhãn hiệu của Supercell. Supercell không chịu trách nhiệm về nội dung này.

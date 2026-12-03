@@ -49,6 +49,6 @@
 
 [บล็อก](https://clashbotu.com/th/blog/clash-royale-bot-android-setup/)
 
-[ติดต่อและขอความช่วยเหลือ](https://clashbotu.com/th/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905380545553)
+[ติดต่อและขอความช่วยเหลือ](https://clashbotu.com/th/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
 
 ไม่มีความเกี่ยวข้องกับ Supercell และ Clash Royale เป็นเครื่องหมายการค้าของ Supercell Supercell ไม่รับผิดชอบต่อเนื้อหานี้
