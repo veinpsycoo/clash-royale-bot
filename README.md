@@ -16,9 +16,9 @@ This repository provides product information and setup guidance. APK downloads a
 - **Session limits:** set match and time limits; the session stops when either limit is reached.
 - **Three play styles:** Balanced, Aggressive and Defensive.
 - **Application panel:** Live, My account, Settings, Permissions and Log provide session controls, preferences and recent actions.
-- **Application languages:** Turkish and English. The website and these guides cover 22 languages.
+- **Application languages:** 22. The website and these guides cover the same 22 languages.
 
-Reward and chest collection is inactive in this release. The bot does not spend gems or gold. You may need to dismiss reward screens manually.
+Between matches, the bot collects free rewards and upgrades cards with gold only; you can turn both off in Settings. It does not spend gems unless you allow it in the Advanced settings.
 
 ## Android, Windows PC and iOS Cloud
 
@@ -34,10 +34,10 @@ Try the product free for **one day (24 hours)** before purchasing. **One license
 
 | Plan | Monthly | Yearly |
 |---|---|---|
-| Android / PC | $7.99 | $69.99 |
-| iOS Cloud | $19.99 | $199 |
+| Android / PC | $24.99 | $109.99 |
+| iOS Cloud | $29.99 | $209 |
 
-For Turkish pricing, Android/PC costs **249 TL/month** or **2.299 TL/year**; iOS Cloud costs **599 TL/month** or **5.999 TL/year** via bank transfer. Card prices differ: see the [Turkish pricing page](https://clashbotu.com/fiyatlar/).
+For Turkish pricing, Android/PC costs **399 TL/month** or **2.449 TL/year**; iOS Cloud costs **749 TL/month** or **6.149 TL/year** via bank transfer. Card prices differ: see the [Turkish pricing page](https://clashbotu.com/fiyatlar/).
 
 Orders and payment are arranged manually through WhatsApp. Review the [English pricing page](https://clashbotu.com/en/pricing/) for payment options and plan details.
 
@@ -60,7 +60,7 @@ The image below is a captured English application panel.
 
 ### What does Clash Royale Bot automate?
 
-It manages match sessions with a selected play style and session limits. Reward and chest collection is inactive, and it does not spend gems or gold.
+It manages match sessions with a selected play style and session limits. Between matches it collects free rewards and upgrades cards with gold only; both can be turned off in Settings. It does not spend gems unless you allow it.
 
 ### Does it work on a phone or a PC?
 
@@ -94,6 +94,6 @@ Yes. Automation carries a risk of account enforcement. Review the game provider�
 
 Use the [download page](https://clashbotu.com/en/download/) and review the [terms](https://clashbotu.com/en/terms/) and [privacy policy](https://clashbotu.com/en/privacy/) before granting permissions. Test the setup during the one-day trial.
 
-**[Contact and support](https://clashbotu.com/en/contact/)** · **[Telegram](https://t.me/crbot_news)** · **[WhatsApp](https://wa.me/905309483277)**
+**[Contact and support](https://clashbotu.com/en/contact/)** · **[Telegram](https://t.me/crbot_news)** · **[WhatsApp](https://wa.me/905454366264)**
 
 Not affiliated with Supercell; Clash Royale is a trademark of Supercell. Supercell is not responsible for this content.
