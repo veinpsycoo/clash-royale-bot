@@ -24,10 +24,10 @@ Prøv gratis i én dag · 1 lisens = 1 enhet
 
 | Abonnement | Pris via WhatsApp (USD) |
 |---|---|
-| Android / PC · Månedlig | 7,99 USD |
-| Android / PC · Årlig | 69,99 USD |
-| iOS-sky · Månedlig | 19,99 USD |
-| iOS-sky · Årlig | 199 USD |
+| Android / PC · Månedlig | 24,99 USD |
+| Android / PC · Årlig | 109,99 USD |
+| iOS-sky · Månedlig | 29,99 USD |
+| iOS-sky · Årlig | 209 USD |
 
 [Priser](https://clashbotu.com/no/priser/)
 
@@ -45,12 +45,12 @@ Prøv gratis i én dag · 1 lisens = 1 enhet
 
 Automatisering medfører risiko for reaksjoner mot kontoen. Les spilltilbyderens regler og ta hensyn til risikoen.
 
-Tilgjengelighet og skjermopptak kreves. Boten samler ikke belønninger eller kister og bruker ikke edelstener eller gull. Spilloppdateringer kan påvirke driften.
+Tilgjengelighet og skjermopptak kreves. Mellom kampene samler boten gratis belønninger og oppgraderer kort bare med gull; begge deler kan slås av i innstillingene. Den bruker ikke juveler med mindre du tillater det i de avanserte innstillingene. Spilloppdateringer kan påvirke driften.
 
 For å sette opp Clash Royale Bot installerer du Android-APK-en, aktiverer en lisens eller prøveperiode og gir tillatelsene som trengs for å lese spillet og utføre trykk. Deretter lagrer du øktgrensene og observerer en kort økt for å kontrollere oppsettet på telefonen.
 
 [Clash Royale Bot: installer APK på Android](https://clashbotu.com/no/blogg/clash-royale-bot-android-oppsett/)
 
-[Kontakt og brukerstøtte](https://clashbotu.com/no/kontakt/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Kontakt og brukerstøtte](https://clashbotu.com/no/kontakt/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Ikke tilknyttet Supercell; Clash Royale er et varemerke som tilhører Supercell. Supercell er ikke ansvarlig for dette innholdet.
