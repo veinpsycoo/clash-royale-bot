@@ -45,12 +45,12 @@ Einen Tag kostenlos testen · 1 Lizenz = 1 Gerät
 
 Automatisierung kann zu Maßnahmen gegen dein Spielkonto führen. Lies die Regeln des Spieleanbieters und berücksichtige dieses Risiko.
 
-Bedienungshilfe und Bildschirmaufnahme sind erforderlich. Der Bot sammelt keine Belohnungen oder Truhen und gibt keine Juwelen oder Gold aus. Spielupdates können die Funktion beeinträchtigen.
+Bedienungshilfe und Bildschirmaufnahme sind erforderlich. Zwischen den Kämpfen sammelt der Bot kostenlose Belohnungen ein und verbessert Karten ausschließlich mit Gold; beides lässt sich in den Einstellungen abschalten. Juwelen gibt er nicht aus, solange du es nicht in den erweiterten Einstellungen erlaubst. Spielupdates können die Funktion beeinträchtigen.
 
 Um Clash Royale Bot einzurichten, installierst du die Android-APK, aktivierst eine Lizenz oder den Testzugang und erteilst die Berechtigungen zum Lesen des Bildschirms und Ausführen von Berührungen. Speichere anschließend deine Sitzungslimits und beobachte einen kurzen ersten Durchlauf, bevor du dich auf die gewählte Konfiguration verlässt.
 
 [Clash Royale Bot: Android-APK einrichten](https://clashbotu.com/de/blog/clash-royale-bot-android-einrichtung/)
 
-[Kontakt und Hilfe](https://clashbotu.com/de/kontakt/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Kontakt und Hilfe](https://clashbotu.com/de/kontakt/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Keine Verbindung zu Supercell; Clash Royale ist eine Marke von Supercell. Supercell ist für diese Inhalte nicht verantwortlich.
