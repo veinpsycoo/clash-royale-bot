@@ -24,10 +24,10 @@ Dùng thử miễn phí một ngày · 1 giấy phép = 1 thiết bị
 
 | Gói | Giá qua WhatsApp (USD) |
 |---|---|
-| Android / PC · Hằng tháng | $7.99 |
-| Android / PC · Hằng năm | $69.99 |
-| Đám mây iOS · Hằng tháng | $19.99 |
-| Đám mây iOS · Hằng năm | $199 |
+| Android / PC · Hằng tháng | $24.99 |
+| Android / PC · Hằng năm | $109.99 |
+| Đám mây iOS · Hằng tháng | $29.99 |
+| Đám mây iOS · Hằng năm | $209 |
 
 [Bảng giá](https://clashbotu.com/vi/pricing/)
 
@@ -45,12 +45,12 @@ Dùng thử miễn phí một ngày · 1 giấy phép = 1 thiết bị
 
 Sử dụng tự động hóa có nguy cơ khiến tài khoản bị xử lý. Hãy đọc quy định của nhà cung cấp trò chơi và cân nhắc rủi ro này.
 
-Cần quyền trợ năng và ghi màn hình. Bot không nhận phần thưởng hay rương và không tiêu ngọc hoặc vàng. Cập nhật trò chơi có thể ảnh hưởng hoạt động.
+Cần quyền trợ năng và ghi màn hình. Giữa các trận, bot nhận phần thưởng miễn phí và nâng cấp thẻ chỉ bằng vàng; bạn có thể tắt cả hai trong phần Cài đặt. Bot không tiêu ngọc trừ khi bạn cho phép trong phần cài đặt nâng cao. Cập nhật trò chơi có thể ảnh hưởng hoạt động.
 
 Để cài Clash Royale Bot, hãy cài APK Android, kích hoạt giấy phép hoặc dùng thử rồi cấp quyền đọc trò chơi và thực hiện thao tác chạm.
 
 [Cài đặt APK Clash Royale Bot trên Android](https://clashbotu.com/vi/blog/cai-dat-clash-royale-bot-tren-android/)
 
-[Liên hệ và hỗ trợ](https://clashbotu.com/vi/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Liên hệ và hỗ trợ](https://clashbotu.com/vi/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Không liên kết với Supercell; Clash Royale là nhãn hiệu của Supercell. Supercell không chịu trách nhiệm về nội dung này.
