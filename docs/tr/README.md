@@ -24,10 +24,10 @@ Dengeli, Saldırgan veya Savunmacı yaklaşımı seç.
 
 | Plan | Havale / EFT |
 |---|---|
-| Android / PC · Aylık | 249 TL |
-| Android / PC · Yıllık | 2.299 TL |
-| iOS Bulut · Aylık | 599 TL |
-| iOS Bulut · Yıllık | 5.999 TL |
+| Android / PC · Aylık | 399 TL |
+| Android / PC · Yıllık | 2.449 TL |
+| iOS Bulut · Aylık | 749 TL |
+| iOS Bulut · Yıllık | 6.149 TL |
 
 [Fiyatlar](https://clashbotu.com/fiyatlar/)
 
@@ -45,12 +45,12 @@ Dengeli, Saldırgan veya Savunmacı yaklaşımı seç.
 
 Otomasyon kullanımı hesap yaptırımı riski taşır. Oyun sağlayıcısının kurallarını incele ve bu riski değerlendir.
 
-Erişilebilirlik ve ekran paylaşımı izni gerekir. Ödül veya sandık toplamaz; elmas ve altın harcamaz. Oyun güncellemeleri çalışmayı etkileyebilir.
+Erişilebilirlik ve ekran paylaşımı izni gerekir. Bot, maç aralarında ücretsiz ödülleri toplar ve kartları yalnız altınla yükseltir; ikisini de Ayarlar bölümünden kapatabilirsin. Gelişmiş ayarlardan izin vermediğin sürece elmas harcamaz. Oyun güncellemeleri çalışmayı etkileyebilir.
 
 Clash Royale Bot kurulumu; Android APK'yı yükleme, lisans veya denemeyi etkinleştirme, gerekli izinleri açma ve oturum ayarlarını kaydetme adımlarından oluşur. İlk çalıştırmayı gözlemleyebileceğiniz kısa bir oturumla yaparak telefonunuzdaki başlatma ve durdurma davranışını kontrol edin.
 
 [Clash Royale Bot Android APK Kurulum Rehberi](https://clashbotu.com/blog/clash-royale-bot-android-kurulum/)
 
-[İletişim ve destek](https://clashbotu.com/iletisim/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[İletişim ve destek](https://clashbotu.com/iletisim/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Supercell ile bağlantılı değildir; Clash Royale, Supercell'in ticari markasıdır. Supercell bu içerikten sorumlu değildir.
