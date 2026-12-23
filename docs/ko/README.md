@@ -24,10 +24,10 @@ Clash Royale Bot으로 자동 전투 세션을 관리하세요. 플레이 스타
 
 | 요금제 | WhatsApp 이용 가격 (USD) |
 |---|---|
-| Android / PC · 월간 | $7.99 |
-| Android / PC · 연간 | $69.99 |
-| iOS 클라우드 · 월간 | $19.99 |
-| iOS 클라우드 · 연간 | $199 |
+| Android / PC · 월간 | $24.99 |
+| Android / PC · 연간 | $109.99 |
+| iOS 클라우드 · 월간 | $29.99 |
+| iOS 클라우드 · 연간 | $209 |
 
 [요금](https://clashbotu.com/ko/pricing/)
 
@@ -45,12 +45,12 @@ Clash Royale Bot으로 자동 전투 세션을 관리하세요. 플레이 스타
 
 자동화 사용에는 계정 제재 위험이 있습니다. 게임 제공자의 규정을 확인하고 위험을 고려하세요.
 
-접근성 및 화면 캡처 권한이 필요합니다. 보상이나 상자를 수집하지 않으며 보석과 골드도 사용하지 않습니다. 게임 업데이트가 작동에 영향을 줄 수 있습니다.
+접근성 및 화면 캡처 권한이 필요합니다. 전투 사이에 무료 보상을 받고, 카드는 골드로만 업그레이드합니다. 두 기능 모두 설정에서 끌 수 있습니다. 고급 설정에서 허용하지 않는 한 보석은 쓰지 않습니다. 게임 업데이트가 작동에 영향을 줄 수 있습니다.
 
 Clash Royale Bot을 설정하려면 Android APK를 설치하고 라이선스나 체험을 활성화한 뒤, 게임을 읽고 화면을 누르는 데 필요한 권한을 허용하세요. 세션 제한을 저장하고 짧은 세션을 직접 지켜보며 설정이 작동하는지 확인하세요.
 
 [Clash Royale Bot Android 설치](https://clashbotu.com/ko/blog/clash-royale-bot-android-setup/)
 
-[문의 및 지원](https://clashbotu.com/ko/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[문의 및 지원](https://clashbotu.com/ko/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Supercell과 제휴 관계가 없으며, Clash Royale은 Supercell의 상표입니다. Supercell은 이 콘텐츠에 대해 책임을 지지 않습니다.
