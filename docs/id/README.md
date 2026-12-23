@@ -24,10 +24,10 @@ Coba gratis sehari · 1 lisensi = 1 perangkat
 
 | Paket | Harga melalui WhatsApp (USD) |
 |---|---|
-| Android / PC · Bulanan | $7.99 |
-| Android / PC · Tahunan | $69.99 |
-| Cloud iOS · Bulanan | $19.99 |
-| Cloud iOS · Tahunan | $199 |
+| Android / PC · Bulanan | $24.99 |
+| Android / PC · Tahunan | $109.99 |
+| Cloud iOS · Bulanan | $29.99 |
+| Cloud iOS · Tahunan | $209 |
 
 [Paket dan Harga Bot](https://clashbotu.com/id/pricing/)
 
@@ -45,12 +45,12 @@ Coba gratis sehari · 1 lisensi = 1 perangkat
 
 Penggunaan otomatisasi berisiko menyebabkan tindakan terhadap akun. Tinjau aturan penyedia permainan dan pertimbangkan risikonya.
 
-Diperlukan izin aksesibilitas dan perekaman layar. Bot tidak mengumpulkan hadiah atau peti dan tidak menggunakan permata atau emas. Pembaruan permainan dapat memengaruhi pengoperasian.
+Diperlukan izin aksesibilitas dan perekaman layar. Di antara pertandingan, bot mengumpulkan hadiah gratis dan meningkatkan kartu hanya dengan emas; keduanya bisa dimatikan di Pengaturan. Bot tidak menggunakan permata kecuali kamu mengizinkannya di pengaturan lanjutan. Pembaruan permainan dapat memengaruhi pengoperasian.
 
 Untuk menyiapkan Clash Royale Bot, pasang APK Android, aktifkan lisensi atau uji coba, lalu berikan izin untuk membaca game dan melakukan sentuhan. Setelah itu, simpan batas sesi dan periksa sesi singkat yang kamu awasi sebelum mengandalkan pengaturannya.
 
 [Cara Instal APK Clash Royale Bot di Android](https://clashbotu.com/id/blog/cara-instal-clash-royale-bot-android/)
 
-[Kontak dan dukungan](https://clashbotu.com/id/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Kontak dan dukungan](https://clashbotu.com/id/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Tidak berafiliasi dengan Supercell; Clash Royale adalah merek dagang milik Supercell. Supercell tidak bertanggung jawab atas konten ini.
