@@ -24,10 +24,10 @@ Probeer één dag gratis · 1 licentie = 1 apparaat
 
 | Abonnement | Prijs via WhatsApp (USD) |
 |---|---|
-| Android / pc · Maandelijks | US$ 7,99 |
-| Android / pc · Jaarlijks | US$ 69,99 |
-| iOS-cloud · Maandelijks | US$ 19,99 |
-| iOS-cloud · Jaarlijks | US$ 199 |
+| Android / pc · Maandelijks | US$ 24,99 |
+| Android / pc · Jaarlijks | US$ 109,99 |
+| iOS-cloud · Maandelijks | US$ 29,99 |
+| iOS-cloud · Jaarlijks | US$ 209 |
 
 [Prijzen](https://clashbotu.com/nl/prijzen/)
 
@@ -45,12 +45,12 @@ Probeer één dag gratis · 1 licentie = 1 apparaat
 
 Automatisering brengt een risico op maatregelen tegen je account met zich mee. Lees de regels van de spelaanbieder en houd rekening met dat risico.
 
-Toegankelijkheid en schermopname zijn vereist. De bot verzamelt geen beloningen of kisten en geeft geen edelstenen of goud uit. Spelupdates kunnen de werking beïnvloeden.
+Toegankelijkheid en schermopname zijn vereist. Tussen de gevechten door verzamelt de bot gratis beloningen en verbetert hij kaarten alleen met goud; beide functies kun je uitschakelen in de instellingen. Edelstenen geeft hij niet uit, tenzij je dat in de geavanceerde instellingen toestaat. Spelupdates kunnen de werking beïnvloeden.
 
 Voor het instellen van Clash Royale Bot installeer je de Android-APK, activeer je een licentie of proefperiode en geef je toestemming om het spel te lezen en tikken uit te voeren. Sla daarna je sessielimieten op en volg eerst een korte sessie voordat je op de configuratie vertrouwt.
 
 [Clash Royale Bot installeren op Android](https://clashbotu.com/nl/blog/clash-royale-bot-installeren-op-android/)
 
-[Contact en support](https://clashbotu.com/nl/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Contact en support](https://clashbotu.com/nl/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Niet verbonden aan Supercell; Clash Royale is een handelsmerk van Supercell. Supercell is niet verantwoordelijk voor deze inhoud.
