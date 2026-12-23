@@ -22,10 +22,10 @@ Clash Royale Botで自動対戦のセッションを管理。プレイスタイ�
 
 | プラン | WhatsAppでの料金（USD） |
 |---|---|
-| Android / PC · 月額 | $7.99 |
-| Android / PC · 年額 | $69.99 |
-| iOSクラウド · 月額 | $19.99 |
-| iOSクラウド · 年額 | $199 |
+| Android / PC · 月額 | $24.99 |
+| Android / PC · 年額 | $109.99 |
+| iOSクラウド · 月額 | $29.99 |
+| iOSクラウド · 年額 | $209 |
 
 [料金](https://clashbotu.com/ja/pricing/)
 
@@ -43,12 +43,12 @@ Clash Royale Botで自動対戦のセッションを管理。プレイスタイ�
 
 自動化の利用には、アカウントへの制裁のリスクがあります。ゲーム提供者の規約を確認し、リスクを検討してください。
 
-ユーザー補助と画面キャプチャの権限が必要です。報酬や宝箱は回収せず、エメラルドやゴールドも消費しません。ゲームの更新が動作に影響する場合があります。
+ユーザー補助と画面キャプチャの権限が必要です。バトルの合間に無料報酬を受け取り、カードをゴールドだけで強化します。どちらも設定でオフにできます。詳細設定で許可しない限り、エメラルドは消費しません。ゲームの更新が動作に影響する場合があります。
 
 Clash Royale Botを設定するには、Android用APKをインストールし、ライセンスまたは体験を有効にして、ゲーム画面の読み取りとタップ操作に必要な権限を付与します。
 
 [Clash Royale BotのAndroid設定](https://clashbotu.com/ja/blog/clash-royale-bot-android-setup/)
 
-[お問い合わせ・サポート](https://clashbotu.com/ja/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[お問い合わせ・サポート](https://clashbotu.com/ja/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Supercellとは関係ありません。Clash RoyaleはSupercellの商標です。 Supercellはこのコンテンツについて責任を負いません。
