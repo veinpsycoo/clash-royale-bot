@@ -24,10 +24,10 @@ Wypróbuj jeden dzień bezpłatnie · 1 licencja = 1 urządzenie
 
 | Plan | Cena przez WhatsApp (USD) |
 |---|---|
-| Android / PC · Miesięcznie | 7,99 USD |
-| Android / PC · Rocznie | 69,99 USD |
-| Chmura iOS · Miesięcznie | 19,99 USD |
-| Chmura iOS · Rocznie | 199 USD |
+| Android / PC · Miesięcznie | 24,99 USD |
+| Android / PC · Rocznie | 109,99 USD |
+| Chmura iOS · Miesięcznie | 29,99 USD |
+| Chmura iOS · Rocznie | 209 USD |
 
 [Cennik](https://clashbotu.com/pl/cennik/)
 
@@ -45,12 +45,12 @@ Wypróbuj jeden dzień bezpłatnie · 1 licencja = 1 urządzenie
 
 Automatyzacja wiąże się z ryzykiem sankcji wobec konta. Zapoznaj się z zasadami dostawcy gry i uwzględnij to ryzyko.
 
-Wymagane są ułatwienia dostępu i przechwytywanie ekranu. Bot nie zbiera nagród ani skrzyń i nie wydaje klejnotów ani złota. Aktualizacje gry mogą wpłynąć na działanie.
+Wymagane są ułatwienia dostępu i przechwytywanie ekranu. Między meczami bot zbiera darmowe nagrody i ulepsza karty wyłącznie za złoto; obie funkcje możesz wyłączyć w ustawieniach. Nie wydaje klejnotów, chyba że zezwolisz na to w ustawieniach zaawansowanych. Aktualizacje gry mogą wpłynąć na działanie.
 
 Aby przygotować Clash Royale Bot, zainstaluj APK na Androidzie, aktywuj licencję lub próbę i udziel uprawnień do odczytu ekranu oraz wykonywania dotknięć. Następnie zapisz limity i przeprowadź krótką sesję pod obserwacją. Dopiero na podstawie jej przebiegu oceniaj, czy konfiguracja działa na Twoim telefonie zgodnie z opisem.
 
 [Clash Royale Bot: instalacja APK na Androidzie](https://clashbotu.com/pl/blog/clash-royale-bot-instalacja-android/)
 
-[Kontakt i pomoc](https://clashbotu.com/pl/kontakt/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Kontakt i pomoc](https://clashbotu.com/pl/kontakt/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Brak powiązań z Supercell; Clash Royale jest znakiem towarowym Supercell. Supercell nie ponosi odpowiedzialności za te treści.
