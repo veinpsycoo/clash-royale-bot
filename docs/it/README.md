@@ -24,10 +24,10 @@ Prova gratis per un giorno · 1 licenza = 1 dispositivo
 
 | Piano | Prezzo via WhatsApp (USD) |
 |---|---|
-| Android / PC · Mensile | 7,99 USD |
-| Android / PC · Annuale | 69,99 USD |
-| Cloud iOS · Mensile | 19,99 USD |
-| Cloud iOS · Annuale | 199 USD |
+| Android / PC · Mensile | 24,99 USD |
+| Android / PC · Annuale | 109,99 USD |
+| Cloud iOS · Mensile | 29,99 USD |
+| Cloud iOS · Annuale | 209 USD |
 
 [Prezzi](https://clashbotu.com/it/prezzi/)
 
@@ -45,12 +45,12 @@ Prova gratis per un giorno · 1 licenza = 1 dispositivo
 
 L’automazione comporta il rischio di sanzioni sull’account. Consulta le regole del fornitore del gioco e considera questo rischio.
 
-Sono necessarie le autorizzazioni di accessibilità e acquisizione dello schermo. Non raccoglie ricompense o bauli e non spende gemme né oro. Gli aggiornamenti del gioco possono influire sul funzionamento.
+Sono necessarie le autorizzazioni di accessibilità e acquisizione dello schermo. Tra una partita e l’altra il bot raccoglie le ricompense gratuite e migliora le carte solo con l’oro; puoi disattivare entrambe le funzioni nelle impostazioni. Non spende gemme, a meno che tu non lo consenta nelle impostazioni avanzate. Gli aggiornamenti del gioco possono influire sul funzionamento.
 
 Per configurare Clash Royale Bot, installa l'APK Android, attiva una licenza o una prova e concedi le autorizzazioni necessarie per leggere il gioco ed eseguire tocchi. Poi salva i limiti della sessione e controlla una breve prova osservandola, prima di fare affidamento sulla configurazione.
 
 [Clash Royale Bot: installare l'APK su Android](https://clashbotu.com/it/blog/clash-royale-bot-installazione-android/)
 
-[Contatti e assistenza](https://clashbotu.com/it/contatti/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Contatti e assistenza](https://clashbotu.com/it/contatti/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Non affiliato a Supercell; Clash Royale è un marchio di Supercell. Supercell non è responsabile di questi contenuti.
