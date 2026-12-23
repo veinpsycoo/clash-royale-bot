@@ -24,10 +24,10 @@
 
 | 方案 | WhatsApp 購買價格（USD） |
 |---|---|
-| Android / PC · 月繳 | $7.99 |
-| Android / PC · 年繳 | $69.99 |
-| iOS 雲端 · 月繳 | $19.99 |
-| iOS 雲端 · 年繳 | $199 |
+| Android / PC · 月繳 | $24.99 |
+| Android / PC · 年繳 | $109.99 |
+| iOS 雲端 · 月繳 | $29.99 |
+| iOS 雲端 · 年繳 | $209 |
 
 [價格](https://clashbotu.com/zh-TW/pricing/)
 
@@ -45,12 +45,12 @@
 
 使用自動化有帳號受到處分的風險。請查看遊戲供應商的規則，並評估這項風險。
 
-需要無障礙與螢幕擷取權限。不會收集獎勵或寶箱，也不會消耗寶石或金幣。遊戲更新可能影響運作。
+需要無障礙與螢幕擷取權限。腳本會在對戰空檔領取免費獎勵，並且只用金幣升級卡牌；兩項功能都可以在設定中關閉。除非你在進階設定中允許，否則不會消耗寶石。遊戲更新可能影響運作。
 
 設定 Clash Royale Bot 時，先安裝 Android APK，啟用授權或試用，再授予讀取遊戲與執行點擊所需的權限。接著儲存執行上限，安排一次短時間且有人觀察的操作，確認設定後再使用。
 
 [Clash Royale Bot 安卓安裝指南](https://clashbotu.com/zh-TW/blog/clash-royale-bot-android-setup/)
 
-[聯絡與支援](https://clashbotu.com/zh-TW/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[聯絡與支援](https://clashbotu.com/zh-TW/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 與 Supercell 無關聯；Clash Royale 為 Supercell 的商標。 Supercell不對此內容負責。
