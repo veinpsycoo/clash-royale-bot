@@ -24,10 +24,10 @@ Probar gratis un día · 1 licencia = 1 dispositivo
 
 | Plan | Precio por WhatsApp (USD) |
 |---|---|
-| Android / PC · Mensual | 7,99 US$ |
-| Android / PC · Anual | 69,99 US$ |
-| iOS en la nube · Mensual | 19,99 US$ |
-| iOS en la nube · Anual | 199 US$ |
+| Android / PC · Mensual | 24,99 US$ |
+| Android / PC · Anual | 109,99 US$ |
+| iOS en la nube · Mensual | 29,99 US$ |
+| iOS en la nube · Anual | 209 US$ |
 
 [Precios](https://clashbotu.com/es/precios/)
 
@@ -45,12 +45,12 @@ Probar gratis un día · 1 licencia = 1 dispositivo
 
 La automatización puede dar lugar a sanciones sobre tu cuenta. Revisa las normas del proveedor del juego y ten en cuenta este riesgo.
 
-Se necesitan permisos de accesibilidad y captura de pantalla. No recoge recompensas ni cofres y no gasta gemas ni oro. Las actualizaciones del juego pueden afectar a su funcionamiento.
+Se necesitan permisos de accesibilidad y captura de pantalla. Entre partidas, el bot recoge recompensas gratuitas y mejora cartas solo con oro; puedes desactivar ambas funciones en Ajustes. No gasta gemas si no lo permites en los ajustes avanzados. Las actualizaciones del juego pueden afectar a su funcionamiento.
 
 Para configurar Clash Royale Bot, instala el APK para Android, activa una licencia o prueba y concede los permisos necesarios para leer el juego y realizar pulsaciones.
 
 [Instalar el APK de Clash Royale Bot en Android](https://clashbotu.com/es/blog/clash-royale-bot-instalacion-android/)
 
-[Contacto y soporte](https://clashbotu.com/es/contacto/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Contacto y soporte](https://clashbotu.com/es/contacto/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Sin afiliación con Supercell; Clash Royale es una marca de Supercell. Supercell no se responsabiliza de este contenido.
