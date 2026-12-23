@@ -24,10 +24,10 @@ Einen Tag kostenlos testen · 1 Lizenz = 1 Gerät
 
 | Tarif | Preis über WhatsApp (USD) |
 |---|---|
-| Android / PC · Monatlich | 7,99 $ |
-| Android / PC · Jährlich | 69,99 $ |
-| iOS-Cloud · Monatlich | 19,99 $ |
-| iOS-Cloud · Jährlich | 199 $ |
+| Android / PC · Monatlich | 24,99 $ |
+| Android / PC · Jährlich | 109,99 $ |
+| iOS-Cloud · Monatlich | 29,99 $ |
+| iOS-Cloud · Jährlich | 209 $ |
 
 [Preise](https://clashbotu.com/de/preise/)
 
