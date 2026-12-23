@@ -24,10 +24,10 @@ Essayer un jour gratuitement · 1 licence = 1 appareil
 
 | Offre | Prix via WhatsApp (USD) |
 |---|---|
-| Android / PC · Mensuel | 7,99 $ |
-| Android / PC · Annuel | 69,99 $ |
-| Cloud iOS · Mensuel | 19,99 $ |
-| Cloud iOS · Annuel | 199 $ |
+| Android / PC · Mensuel | 24,99 $ |
+| Android / PC · Annuel | 109,99 $ |
+| Cloud iOS · Mensuel | 29,99 $ |
+| Cloud iOS · Annuel | 209 $ |
 
 [Tarifs](https://clashbotu.com/fr/tarifs/)
 
@@ -45,12 +45,12 @@ Essayer un jour gratuitement · 1 licence = 1 appareil
 
 L’automatisation expose ton compte à des sanctions. Consulte les règles de l’éditeur du jeu et tiens compte de ce risque.
 
-Les autorisations d’accessibilité et de capture d’écran sont nécessaires. Le bot ne récupère ni récompenses ni coffres et ne dépense ni gemmes ni or. Les mises à jour du jeu peuvent affecter son fonctionnement.
+Les autorisations d’accessibilité et de capture d’écran sont nécessaires. Entre les combats, le bot récupère les récompenses gratuites et améliore les cartes uniquement avec de l’or ; ces deux options se désactivent dans les paramètres. Il ne dépense pas de gemmes, sauf si tu l’autorises dans les paramètres avancés. Les mises à jour du jeu peuvent affecter son fonctionnement.
 
 Pour configurer Clash Royale Bot, installez son APK Android, activez une licence ou l’essai gratuit, puis accordez les autorisations nécessaires à la lecture du jeu et aux appuis sur l’écran. Enregistrez ensuite vos limites et vérifiez une courte session sous votre surveillance avant de vous fier aux réglages.
 
 [Installer Clash Royale Bot sur Android : guide APK](https://clashbotu.com/fr/blog/installer-clash-royale-bot-android/)
 
-[Contact et assistance](https://clashbotu.com/fr/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905309483277)
+[Contact et assistance](https://clashbotu.com/fr/contact/) · [Telegram](https://t.me/crbot_news) · [WhatsApp](https://wa.me/905454366264)
 
 Sans affiliation avec Supercell ; Clash Royale est une marque de Supercell. Supercell n’est pas responsable de ce contenu.
